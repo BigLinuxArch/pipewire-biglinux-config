@@ -5,14 +5,14 @@ pkgdesc="Pipewire configuration to better audio compatibility"
 depends=('pipewire')
 # makedepends=('')
 # conflicts=('')
-pkgver=$(date +%y.%m.%d)
-pkgrel=$(date +%H%M)
+pkgver=24.12.28
+pkgrel=2043
 arch=('any')
 license=('GPL3')
 url="https://github.com/biglinux/pipewire-biglinux-config"
 provides=("pipewire-biglinux-config-git")
 replaces=('pipewire-biglinux-config-git')
-source=("git+${url}.git")
+source=("git+${url}.git#branch=stable-2024-12-28_17-39")
 md5sums=('SKIP')
 if [ -e "${pkgname}.install" ];then
     install=${pkgname}.install
